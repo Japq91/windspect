@@ -13,9 +13,12 @@ filename = '../data/432024-08-01-00-00.epta'
 timestamps, wind_speed, _, df_extra = read_epta_file(filename)
 
 # === DERIVED PARAMETERS ===
-ta = df_extra['temperature'].values   # Air temperature (°C)
-rh = df_extra['humidity'].values       # Relative humidity (%)
-pa = df_extra['pressure1'].values      # Pressure (hPa)
+#ta = df_extra['temperature'].values   # Air temperature (°C)
+#rh = df_extra['humidity'].values       # Relative humidity (%)
+#pa = df_extra['pressure1'].values      # Pressure (hPa)
+ta = df_extra['temperatura'].values       # Temperatura del aire (°C)
+rh = df_extra['umidade'].values           # Humedad relativa (%)
+p  = df_extra['pressao1'].values          # Presión (hPa)
 ts = 26.0                             # Sea surface temperature (°C)
 z  = 93                               # Measurement height (m)
 #'''
